@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0f14" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <meta
+      name="description"
+      content="Convert EPUB to epubz (7z + JPEG XL) and back — locally, without uploading books to the cloud."
+    />
+    <title>epubz studio — EPUB ⇄ 7z + JPEG XL</title>
+    <script type="module" crossorigin src="./assets/index-Dv9TdX04.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BDcivr4p.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // GitHub Pages is configured to build from the branch root: send visitors
+      // to the prebuilt app in dist/. The built index does not contain the
+      // /src/main.tsx entry, so this script is inert for the production build.
+      if (location.hostname.endsWith('github.io') && document.querySelector('script[src="/src/main.tsx"]')) {
+        location.replace(location.pathname.replace(/[^/]*$/, '') + 'dist/')
+      }
+    </script>
+  </body>
+</html>

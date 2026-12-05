@@ -18,5 +18,13 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // GitHub Pages is configured to build from the branch root: send visitors
+      // to the prebuilt app in dist/. The built index does not contain the
+      // /src/main.tsx entry, so this script is inert for the production build.
+      if (location.hostname.endsWith('github.io') && document.querySelector('script[src="/src/main.tsx"]')) {
+        location.replace(location.pathname.replace(/[^/]*$/, '') + 'dist/')
+      }
+    </script>
   </body>
 </html>
