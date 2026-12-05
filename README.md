@@ -105,3 +105,12 @@ two hours. Bind to loopback unless you add authentication.
 
 `7z-wasm` (7-Zip, LGPL), `@jsquash/jxl` (libjxl, Apache-2.0), `fflate` (MIT), React
 (MIT), Vite (MIT).
+
+## License
+
+This app is free software: you can redistribute it and/or modify it under the terms of
+the GNU General Public License as published by the Free Software Foundation, either
+version 3 of the License, or (at your option) any later version. See [LICENSE](LICENSE).
+
+Third-party components: `7z-wasm` (LGPL-2.1+), `@jsquash/jxl` / libjxl (Apache-2.0),
+`fflate` (MIT), React and Vite (MIT).
